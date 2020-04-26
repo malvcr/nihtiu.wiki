@@ -25,5 +25,19 @@ Or a very very very small MOXIE.  Where to obtain the extra oxygen?   With filte
 
 Take into consideration that working this problem could help with many other similar issues around.
 
+---
+
+Another detail to visualize.
+
+The ventilators have fixed goals with limited parametrization.  The technician or doctor define a goal (mode) with some parameters and then make the machine to perform it.  But must be modifying it constantly depending on how the patient evolve.
+
+When the lungs are so damaged, it is really difficult to define a fixed goal, and a lot of work must be invested there, as the specialist must evaluate and re-evaluate what is happening and how to deal with that, something really difficult with a lot of patients and when the medical staff is exhausted.
+
+An option is to use the X-Ray and related technologies to identify how the particular set of lungs is damaged, and with the help of AI to define "mutating" goals within a general behavior set.  Then, using algorithms, neural networks and so on, to modify how the machine works according with the known lungs damage topology and the way the sensors are detecting how the patient is "trying" to breath.
+
+This is similar to understand the particular damage in the Apollo 13 and figure how to deal with it to return to Earth with limited resources, but with the usage of independent small computers.  Here, Single Board Computers performing the basic calculations and Microcontrollers managing the mechanical parts.
+
+
+
 
  
