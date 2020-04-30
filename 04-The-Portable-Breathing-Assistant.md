@@ -8,7 +8,9 @@ Could be possible that the right operation mode for the ventilators and related 
 
 Something that the person could carry is important, something with enough power and versatility, but very light and trustworthy.
 
-The portable ventilators are not an option.  They "only" weight 11 pounds.  Oxygen thanks are not practical at all (at least in their simpler form).
+The portable ventilators, as the [Trylogy 200](https://www.hcrmed.com/product/trilogy-200-portable-ventilator-respironics-oxygen-portable-systems), are not an option.  They "only" weight 11 pounds including the batteries.
+
+Oxygen thanks are not practical at all (at least in their simpler form), because they lack of a lot of functionality.
 
 And, if the person wants to have what we call a "normal life", there are more problems to address in the horizon.  Any type of communication must be assisted, because the person is breathing with a machine, it is not so easy to talk in such circumstances.
 
@@ -25,7 +27,7 @@ Or a very very very small MOXIE.  Where to obtain the extra oxygen?   With filte
 
 Take into consideration that working this problem could help with many other similar issues around.
 
----
+# Lungs topology?
 
 Another detail to visualize.
 
@@ -37,7 +39,23 @@ An option is to use the X-Ray and related technologies to identify how the parti
 
 This is similar to understand the particular damage in the Apollo 13 and figure how to deal with it to return to Earth with limited resources, but with the usage of independent small computers.  Here, Single Board Computers performing the basic calculations and Microcontrollers managing the mechanical parts.
 
+# Conveniency
+
+Why to develop two different entities sharing approximately the same goals?
+
+Observe the following modeling:
+
+* Breathing unit (the one the patient always use to breath).
+* Home "Base Station"
+* Hospital "Base Station"
+
+The Breathing unit is a "detachable" element with oxygen and a mask, including enough working logic to provide the breathing experience while the patient is walking or far from a controlled space.
+
+At home, such unit can be attached to a more intelligent and capable "Base Station", that will collect the unit information, recharge it (electricity, gas, water, medicines, etc.) and that have a secure link with the hospital.  The person can have a similar machine at the office or even at the car, to extend the living space.
+
+When arriving to the hospital would be a bigger "Base Station" that will have the capacity to "adjust" the Breathing unit behavior and that can correlate the information with other units (basically would be central network node).
 
 
+In a "Crisis Center" would be an "Access Base Station" in each bed to connect a Breathing unit for each patient needing it to a Central Base Station.  If there is a power failure, the independent Breathing units will work as expected, as portable devices until the power is restored.  No extra elements are needed.
 
- 
+If the patient is in good enough condition to left the hospital but still requires breathing assistance, a Home Base Station will be assigned and the patient will left the hospital in an ambulance with "car support" to arrive securely to his/her home.  Other arrangements will follow outside the critical path.
